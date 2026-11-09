@@ -144,9 +144,20 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Sequence.cpp" />
+    <ClCompile Include="zad1.cpp" />
+    <ClCompile Include="zad2.cpp" />
+    <ClCompile Include="zad3.cpp" />
+    <ClCompile Include="zad4.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="example.fasta" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="gc.fasta" />
+    <None Include="reverse.fasta" />
+    <None Include="rna1.fasta" />
+    <None Include="rna2.fasta" />
+    <None Include="rna3.fasta" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
